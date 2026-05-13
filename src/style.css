@@ -62,6 +62,14 @@ input[type="text"] {
   font-size: 13px;
   background: #fff;
 }
+select {
+  width: 100%;
+  padding: 8px 10px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  font-size: 13px;
+  background: #fff;
+}
 .grid {
   display: grid;
   gap: 12px;
@@ -163,6 +171,36 @@ td input[type="number"] {
   background: #ede9fe;
   color: #5b21b6;
   border: 1px solid #c4b5fd;
+}
+.week-tags {
+  margin-top: 6px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+.week-tag {
+  display: inline-block;
+  font-size: 10px;
+  font-weight: 700;
+  padding: 3px 8px;
+  border-radius: 999px;
+  letter-spacing: 0.2px;
+  white-space: nowrap;
+}
+.week-tag-sueldo {
+  background: #e0e7ff;
+  color: #312e81;
+  border: 1px solid #a5b4fc;
+}
+.week-tag-bono {
+  background: #d1fae5;
+  color: #065f46;
+  border: 1px solid #6ee7b7;
+}
+.week-tag-aguinaldo {
+  background: #cffafe;
+  color: #0e7490;
+  border: 1px solid #22d3ee;
 }
 .current-week-row td {
   background: #fff7ed;
